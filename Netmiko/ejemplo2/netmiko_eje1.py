@@ -4,7 +4,7 @@ from netmiko import ConnectHandler
 
 cisco_device = {
     'device_type': 'cisco_ios',
-    'host': '10.2.0.103',
+    'host': 'X.X.X.X',
     'username': '<usuario>',
     'password': '<contraseña>',
     'ssh_config_file': '~/.ssh/config'
