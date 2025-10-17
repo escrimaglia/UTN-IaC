@@ -184,11 +184,11 @@ modelo:
     devices:
       - hostname: "SW_Bld_A"
         management:
-          ip: "10.2.0.103"
+          ip: "X.X.X.X"
           interface: "GigabitEthernet0/0"
         connection:
           device_type: "cisco_ios"
-          host: "10.2.0.103"
+          host: "X.X.X.X"
           username: "<usuario>"
           password: "<contraseña>"
           global_delay_factor: 1
