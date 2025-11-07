@@ -1,4 +1,4 @@
-defaults: &defaults
+defaults_param: &defaults
   user: <usuario>
   password: <contraseña>
   timeout: 30
