@@ -1,12 +1,12 @@
 ---
 - name: Playbook para ver archivo de configuracion dispositivos Cisco IOS
   hosts: cisco_ios
-  gather_facts: no
+  gather_facts: false
 
   vars:
     ansible_user: <usuario>
     ansible_password: <contraseña>
-    ansible_become: yes
+    ansible_become: true
     ansible_become_method: enable
     ansible_become_password: <contraseña>
 
