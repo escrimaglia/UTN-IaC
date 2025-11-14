@@ -1,0 +1,6 @@
+# Ansible group variables for Cisco IOS access devices
+ansible_network_os: cisco.ios.ios
+ansible_user: <usuario>
+ansible_become: true
+ansible_become_method: ansible.netcommon.enable
+ansible_become_password: <contraseña>

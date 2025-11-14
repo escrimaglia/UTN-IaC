@@ -2,24 +2,33 @@
 # By Ed Scrimaglia
 
 ---
-- name: Playbook para ver archivo de configuracion dispositivos Cisco IOS
-  hosts: cisco_ios
+- name: Playbook para ver salidas de comandos de consulta sobre dispositivos Cisco IOS de acceso
+  hosts: cisco_ios_access
   gather_facts: false
 
-  vars:
-    ansible_user: <usuario>
-    ansible_password: <contraseña>
-    ansible_become: true
-    ansible_become_method: enable
-    ansible_become_password: <contraseña>
-
   tasks:
-    - name: Obtener la configuracion del dispositivo
+    - name: Ejecutar comandos de consulta en los dispositivos de acceso
       cisco.ios.ios_command:
         commands:
-          - show running-config
+          - show ip interface brief
+          - show vlan
       register: device_info
 
-    - name: Mostrar informacion del dispositivo
+    - name: Mostrar informacion de los dispositivos de acceso
+      ansible.builtin.debug:
+        var: device_info.stdout_lines
+
+- name: Playbook para ver salidas de comandos de consulta sobre dispositivos Cisco IOS de core
+  hosts: cisco_ios_core
+  gather_facts: false
+
+  tasks:
+    - name: Ejecutar comandos de consulta en los dispositivos de core
+      cisco.ios.ios_command:
+        commands:
+          - show ip interface brief
+      register: device_info
+
+    - name: Mostrar informacion de los dispositivos de core
       ansible.builtin.debug:
         var: device_info.stdout_lines
