@@ -6,7 +6,7 @@ modelo:
     fecha_creacion: "2024-06-15"
     time_zone: "America/Argentina/Buenos_Aires"
   infra_spec:
-    hosts_group: "cisco_ios_access"
+    hosts_group: "cisco_ios"
     devices:
       - hostname: "SW_Bld_A"
         management:
