@@ -41,8 +41,7 @@ El proyecto requiere Python 3.12 o superior. Las dependencias se gestionan media
 ### Colecciones Ansible Necesarias
 
 ```bash
-ansible-galaxy collection install cisco.ios
-ansible-galaxy collection install ansible.netcommon
+ansible-galaxy collection install -r requirements.yml
 ```
 
 ## Estructura del Proyecto
@@ -288,8 +287,7 @@ uv sync
 ### 3. Instalar Colecciones Ansible
 
 ```bash
-ansible-galaxy collection install cisco.ios
-ansible-galaxy collection install ansible.netcommon
+ansible-galaxy collection install -r requirements.yml
 ```
 
 ### 4. Configurar Credenciales

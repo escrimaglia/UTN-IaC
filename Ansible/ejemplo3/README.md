@@ -323,7 +323,7 @@ ERROR! couldn't resolve module/action 'cisco.ios.ios_config'
 **Solución:**
 
 ```bash
-ansible-galaxy collection install cisco.ios
+ansible-galaxy collection install -r requirements.yml
 ```
 
 ## Mejores Prácticas Implementadas

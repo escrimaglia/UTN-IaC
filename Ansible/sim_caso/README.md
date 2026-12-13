@@ -185,6 +185,9 @@ Esquema de validación que define:
 ```bash
 # Instalar dependencias con uv
 uv sync
+
+# Instalar las colecciones de red (ver requirements.yml)
+ansible-galaxy collection install -r requirements.yml
 ```
 
 ### Flujo de Trabajo Típico

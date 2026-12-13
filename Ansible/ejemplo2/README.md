@@ -318,9 +318,7 @@ Obtiene timestamps en diferentes zonas horarias.
 1. **Colecciones de Ansible:**
 
    ```bash
-   ansible-galaxy collection install cisco.ios
-   ansible-galaxy collection install ansible.utils
-   ansible-galaxy collection install ansible.netcommon
+   ansible-galaxy collection install -r requirements.yml
    ```
 
 2. **Conectividad de red:**
@@ -454,7 +452,7 @@ Si Ansible no encuentra módulos:
 ansible-galaxy collection list
 
 # Instalar colecciones faltantes
-ansible-galaxy collection install cisco.ios ansible.utils ansible.netcommon
+ansible-galaxy collection install -r requirements.yml
 ```
 
 ## Referencias

@@ -1,0 +1,13 @@
+# Colecciones de red más nuevas que las que trae el paquete ansible 13.
+# Las de ansible 13 importan ansible.module_utils._text, que ansible-core 2.20
+# depreca: cada tarea de red imprime varios [DEPRECATION WARNING]. Las
+# versiones que lo corrigen son las mínimas de esta lista.
+# Se instalan una vez, desde la carpeta del proyecto:
+#   ansible-galaxy collection install -r requirements.yml
+collections:
+  - name: ansible.netcommon
+    version: ">=8.6.0"
+  - name: cisco.ios
+    version: ">=11.5.0"
+  - name: ansible.utils
+    version: ">=6.1.1"
