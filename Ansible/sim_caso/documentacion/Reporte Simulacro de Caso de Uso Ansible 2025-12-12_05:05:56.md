@@ -6,7 +6,7 @@ Date: 2025-12-12 -  Time: 05:05:55
 User: <usuario>
 
 ```
-Network Automation Engineer - UTN-FRC
+CCIE, Network Automation Engineer, AI Architect - UTN-FRC
 ```
 
 ## Device - SW-Bld_A
