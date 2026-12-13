@@ -236,15 +236,15 @@ pyyaml >= 6.0.3
 **Ansible:**
 
 ```toml
-ansible >= 12.2.0
+ansible >= 13.0.0
 ansible-pylibssh >= 1.3.0
 jsonschema >= 4.25.1
 ```
 
-**Colecciones Ansible:**
+**Colecciones Ansible** (desde la carpeta de cada proyecto, ver su `requirements.yml`):
 
 ```bash
-ansible-galaxy collection install cisco.ios ansible.netcommon
+ansible-galaxy collection install -r requirements.yml
 ```
 
 **Modelado:**

@@ -34,7 +34,8 @@ Este proyecto implementa automatización de configuración y consulta de disposi
 El proyecto requiere Python 3.12 o superior. Las dependencias se gestionan mediante `pyproject.toml`:
 
 ```toml
-- ansible >= 12.2.0
+- ansible >= 13.0.0
+- ansible-pylibssh >= 1.3.0
 - jsonschema >= 4.25.1
 ```
 
