@@ -277,7 +277,7 @@ Failed to authenticate public key: Access denied for 'publickey'
 ```
 
 **Solución:**
-Asegúrate de que en `inventario.ini` está configurado:
+Pasa cuando `network_cli` usa Paramiko en lugar de libssh. Con el entorno del proyecto, que instala `ansible-pylibssh`, no hace falta nada. Si se usa Paramiko, agregar en `inventario.ini`:
 
 ```ini
 [cisco_ios:vars]

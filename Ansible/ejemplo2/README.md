@@ -52,16 +52,10 @@ timeout = 30
 forks = 10
 host_key_checking = False
 deprecation_warnings = False
-
-[ssh_connection]
-ssh_args = -o ControlMaster=auto -o ControlPersist=60s
-pipelining = True
 ```
 
 **Características clave:**
 
-- Conexiones persistentes para mejorar el rendimiento
-- Pipelining habilitado para reducir overhead
 - Verificación de host_key deshabilitada para entornos de laboratorio
 
 ### Inventario (`inventario.ini`)
