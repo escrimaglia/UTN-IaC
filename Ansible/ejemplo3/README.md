@@ -277,12 +277,16 @@ Failed to authenticate public key: Access denied for 'publickey'
 ```
 
 **Solución:**
-Pasa cuando `network_cli` usa Paramiko en lugar de libssh. Con el entorno del proyecto, que instala `ansible-pylibssh`, no hace falta nada. Si se usa Paramiko, agregar en `inventario.ini`:
+El mensaje despista: la clave pública no tiene nada que ver. libssh prueba primero la contraseña y después las claves de `~/.ssh`, y lo que informa es el último intento que falló. El error aparece cuando la contraseña es incorrecta o no llegó al equipo: el vault no se cargó, o la variable está en un `group_vars` que no le corresponde a ese host.
+
+Para que el mensaje diga la verdad, agregar en `ansible.cfg`:
 
 ```ini
-[cisco_ios:vars]
-ansible_ssh_common_args="-o PubkeyAuthentication=no -o PreferredAuthentications=password"
+[libssh_connection]
+look_for_keys = False
 ```
+
+Con eso, una contraseña incorrecta da `Failed to authenticate with keyboard-interactive` y una que falta, `Failed to find any acceptable way to authenticate`.
 
 ### Problema 2: Variables del vault no se cargan
 
